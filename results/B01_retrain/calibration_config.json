@@ -1,0 +1,22 @@
+{
+  "grade_names": [
+    "特级",
+    "一级",
+    "二级",
+    "等外"
+  ],
+  "grade_cutpoints": [
+    0.2,
+    1.5,
+    2.8000000000000007
+  ],
+  "defect_thresholds": {
+    "霉变": 0.5,
+    "碰伤": 0.9500000000000001,
+    "褐变": 0.2,
+    "冷害": 0.1,
+    "皱缩": 0.30000000000000004,
+    "软烂": 0.5
+  },
+  "note": "B01 validation fruit only; exploratory calibration. No B02 used."
+}

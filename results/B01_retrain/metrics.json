@@ -1,0 +1,179 @@
+{
+  "train": {
+    "n": 8490,
+    "grade_n": 8490,
+    "grade_support": {
+      "特级": 840,
+      "一级": 1658,
+      "二级": 4038,
+      "等外": 1954
+    },
+    "grade_accuracy": 0.7267373380447585,
+    "grade_mae": 0.2739693757361602,
+    "grade_macro_f1_present": 0.7423213375713306,
+    "grade_macro_f1_four_classes": 0.7423213375713306,
+    "grade_qwk": 0.8590462630524593,
+    "defect_n": 8468,
+    "defects": {
+      "霉变": {
+        "positive": 54,
+        "negative": 8414,
+        "f1": 0.9158878504672897,
+        "auprc": 0.9658495707350604
+      },
+      "碰伤": {
+        "positive": 1693,
+        "negative": 6775,
+        "f1": 0.9577950043066322,
+        "auprc": 0.9853897773526684
+      },
+      "褐变": {
+        "positive": 6607,
+        "negative": 1861,
+        "f1": 0.9324528602116318,
+        "auprc": 0.9919227165926432
+      },
+      "冷害": {
+        "positive": 5926,
+        "negative": 2542,
+        "f1": 0.9428697571743929,
+        "auprc": 0.993904245258479
+      },
+      "皱缩": {
+        "positive": 4431,
+        "negative": 4037,
+        "f1": 0.9460288603567777,
+        "auprc": 0.9872922334424069
+      },
+      "软烂": {
+        "positive": 201,
+        "negative": 8267,
+        "f1": 0.8441247002398081,
+        "auprc": 0.9326049294170912
+      }
+    },
+    "defect_macro_f1_both_classes": 0.9231931721260888,
+    "source_resolution_counts": {
+      "3840x2160": 1415
+    },
+    "contains_resized_images": false
+  },
+  "val": {
+    "n": 1415,
+    "grade_n": 1415,
+    "grade_support": {
+      "特级": 87,
+      "一级": 212,
+      "二级": 828,
+      "等外": 288
+    },
+    "grade_accuracy": 0.5399293286219081,
+    "grade_mae": 0.4607773851590106,
+    "grade_macro_f1_present": 0.5693897189432944,
+    "grade_macro_f1_four_classes": 0.5693897189432944,
+    "grade_qwk": 0.7319620892944139,
+    "defect_n": 1415,
+    "defects": {
+      "霉变": {
+        "positive": 8,
+        "negative": 1407,
+        "f1": 0.0,
+        "auprc": 0.1468765318164621
+      },
+      "碰伤": {
+        "positive": 145,
+        "negative": 1270,
+        "f1": 0.6666666666666666,
+        "auprc": 0.8226207626610017
+      },
+      "褐变": {
+        "positive": 1192,
+        "negative": 223,
+        "f1": 0.9352459016393443,
+        "auprc": 0.9825211153792066
+      },
+      "冷害": {
+        "positive": 1111,
+        "negative": 304,
+        "f1": 0.8876190476190476,
+        "auprc": 0.9824529937013122
+      },
+      "皱缩": {
+        "positive": 908,
+        "negative": 507,
+        "f1": 0.8372358652198744,
+        "auprc": 0.9400456637707563
+      },
+      "软烂": {
+        "positive": 2,
+        "negative": 1413,
+        "f1": 0.043478260869565216,
+        "auprc": 0.0654585798816568
+      }
+    },
+    "defect_macro_f1_both_classes": 0.5617076236690831,
+    "source_resolution_counts": {
+      "3840x2160": 1415
+    },
+    "contains_resized_images": false
+  },
+  "internal_test": {
+    "n": 2830,
+    "grade_n": 2830,
+    "grade_support": {
+      "特级": 277,
+      "一级": 467,
+      "二级": 1589,
+      "等外": 497
+    },
+    "grade_accuracy": 0.4530035335689046,
+    "grade_mae": 0.6226148409893993,
+    "grade_macro_f1_present": 0.42063377270738167,
+    "grade_macro_f1_four_classes": 0.42063377270738167,
+    "grade_qwk": 0.6366593838692407,
+    "defect_n": 2829,
+    "defects": {
+      "霉变": {
+        "positive": 0,
+        "negative": 2829,
+        "f1": null,
+        "auprc": null
+      },
+      "碰伤": {
+        "positive": 211,
+        "negative": 2618,
+        "f1": 0.6194029850746269,
+        "auprc": 0.754175226735946
+      },
+      "褐变": {
+        "positive": 2218,
+        "negative": 611,
+        "f1": 0.8505920886873268,
+        "auprc": 0.9768445033328389
+      },
+      "冷害": {
+        "positive": 1964,
+        "negative": 865,
+        "f1": 0.7966151152611614,
+        "auprc": 0.9611853443676756
+      },
+      "皱缩": {
+        "positive": 1734,
+        "negative": 1095,
+        "f1": 0.6578171091445427,
+        "auprc": 0.8824387625257957
+      },
+      "软烂": {
+        "positive": 103,
+        "negative": 2726,
+        "f1": 0.0,
+        "auprc": 0.0847654136977589
+      }
+    },
+    "defect_macro_f1_both_classes": 0.5848854596335317,
+    "source_resolution_counts": {
+      "3840x2160": 1415
+    },
+    "contains_resized_images": false
+  }
+}

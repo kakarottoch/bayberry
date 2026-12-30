@@ -1,0 +1,21 @@
+{
+  "scope": "B01_only",
+  "images": 1415,
+  "observations": 12735,
+  "fruit_count": 9,
+  "seed": 42,
+  "epochs": 25,
+  "best_epoch": 24,
+  "batch": 128,
+  "lr": 0.001,
+  "device": "CPU",
+  "pytorch": "2.10.0+cpu",
+  "features": "Existing original-image frozen LingBot-Vision cache, joined by task_id + region_id",
+  "labels": "unchanged",
+  "splits": {
+    "train": 8490,
+    "val": 1415,
+    "internal_test": 2830
+  },
+  "weights_sha256": "1d03839bbc3bfed8a3bd58e2b24c01a4f0e351244bc77752107a1cb3213f28a4"
+}

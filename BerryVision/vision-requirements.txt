@@ -1,0 +1,6 @@
+-r requirements.txt
+torch>=2.5
+torchvision
+huggingface_hub>=0.30
+omegaconf
+opencv-python-headless

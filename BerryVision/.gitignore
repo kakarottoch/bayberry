@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+weights/
+images/
+*.pt
+reproduced/
+.env
