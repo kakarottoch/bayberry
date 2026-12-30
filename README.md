@@ -83,7 +83,7 @@ Alternatively use `SetupVision.bat` on Windows. Add `--hour 36` only when elapse
 | [trained.npz](BerryVision/trained.npz), [folds.npz](BerryVision/folds.npz), [data/](BerryVision/data/) | Fitted parameters, fold models and reference feature bank |
 | [evaluation/](BerryVision/evaluation/), [summary.json](BerryVision/summary.json) | Evaluation records and metrics |
 | [DATA.md](BerryVision/DATA.md), [verify.py](BerryVision/verify.py) | Data documentation and integrity checks |
-| [Bayberry_Final/BerryFinal/](Bayberry_Final/BerryFinal/) | Offline research presentation and evidence |
+| [BerryFinal (archive)](https://github.com/kakarottoch/bayberry/tree/archive/pre-berryvision-homepage/Bayberry_Final/BerryFinal) | Earlier offline presentation and evidence |
 
 ## Data and reproducibility / 数据与复现
 
@@ -95,4 +95,4 @@ The observations come from one batch and are temporally correlated. Model design
 
 ## Historical versions / 历史版本
 
-The original repository snapshot, earlier model descriptions, source files and historical experiments are preserved in the [archive branch](https://github.com/kakarottoch/bayberry/tree/archive/pre-berryvision-homepage). Earlier Bayberry-LingBot results are historical and should not be confused with the current BerryVision evaluation.
+The original repository snapshot, earlier model descriptions, source files and historical experiments are preserved in the [archive branch](https://github.com/kakarottoch/bayberry/tree/archive/pre-berryvision-homepage). Earlier Bayberry-LingBot results are historical and should not be confused with the current BerryVision evaluation. The main branch is reserved for BerryVision; the archived branch retains the earlier application, training scripts, configurations, results and BerryFinal presentation together with their original paths.
